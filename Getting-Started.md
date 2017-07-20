@@ -1,0 +1,1 @@
+The first thing to do is to define models for tables/views.
